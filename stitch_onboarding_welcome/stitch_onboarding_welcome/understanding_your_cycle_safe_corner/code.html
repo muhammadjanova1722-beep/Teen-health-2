@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Safe Corner - Understanding Your Cycle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;0,800;1,800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#fff6ff",
+              "on-tertiary": "#e9ffe5",
+              "secondary-fixed-dim": "#e5cafe",
+              "primary-dim": "#7e4330",
+              "surface-variant": "#e8e1da",
+              "on-surface": "#35322d",
+              "on-primary-container": "#622d1c",
+              "error": "#ac3434",
+              "surface-container-low": "#f9f3ed",
+              "on-primary": "#fff7f5",
+              "primary": "#8c4e3b",
+              "outline-variant": "#b7b1aa",
+              "on-secondary-fixed": "#4b3661",
+              "error-container": "#f56965",
+              "surface-dim": "#e0d9d1",
+              "on-surface-variant": "#625e59",
+              "on-error-container": "#65000b",
+              "tertiary-fixed-dim": "#ccebc8",
+              "tertiary-fixed": "#daf9d6",
+              "on-background": "#35322d",
+              "surface": "#fef8f3",
+              "secondary-dim": "#5f4a76",
+              "on-primary-fixed": "#481909",
+              "surface-tint": "#8c4e3b",
+              "secondary-container": "#efdbff",
+              "on-secondary-fixed-variant": "#68527f",
+              "primary-fixed": "#fead95",
+              "surface-container-highest": "#e8e1da",
+              "inverse-primary": "#fead95",
+              "inverse-on-surface": "#a09c98",
+              "secondary": "#6c5683",
+              "surface-container-high": "#eee7e0",
+              "on-secondary-container": "#5e4875",
+              "on-tertiary-fixed": "#344e35",
+              "tertiary-container": "#daf9d6",
+              "surface-bright": "#fef8f3",
+              "secondary-fixed": "#efdbff",
+              "primary-container": "#fead95",
+              "tertiary-dim": "#3f593f",
+              "inverse-surface": "#0f0e0b",
+              "on-primary-fixed-variant": "#6d3624",
+              "on-tertiary-container": "#466146",
+              "primary-fixed-dim": "#eea088",
+              "error-dim": "#70030f",
+              "surface-container": "#f3ede6",
+              "on-tertiary-fixed-variant": "#506b50",
+              "outline": "#7f7a74",
+              "background": "#fef8f3",
+              "tertiary": "#4b664b",
+              "on-error": "#fff7f6"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Lexend"],
+              "label": ["Lexend"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Lexend', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fef8f3]/80 dark:bg-[#35322d]/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<span class="text-[#8c4e3b] dark:text-[#fead95] font-black italic font-['Plus_Jakarta_Sans'] tracking-tight text-lg">Kindred Bloom</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#8c4e3b] dark:text-[#fead95] hover:opacity-80 transition-opacity cursor-pointer">notifications</span>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-primary-container">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Soft-focus profile illustration of a teenage girl with a friendly expression and diverse features" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeSdNSOG0jP4FMpgsc77soys0nL7DqYP1fibLV_h2-Y_zJ-FyfeJLVVzH0aQAGKjoeDGtDQviZetHRs2BPyo20Ea368ZuKq63BCp5z9sTa7dw8bizbH4b0o-nsSYl_-CfnVYXLP0_fV0HiVKPIbmVenDX2lsRYG1-9i8NOafY1YUR3jbARZDyKh3zttVueE-IsgYDygZpL3OLz00ggfWvhM7_TOABxSwA5ccbIbEIyUZ2ifVLmbB-7tCDTWU_Ydnoq3TCBZh6neQ"/>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Hero Header -->
+<header class="mb-12">
+<div class="inline-block px-4 py-1.5 rounded-full bg-tertiary-container text-on-tertiary-container text-[11px] font-bold uppercase tracking-widest mb-4">
+                Body Literacy
+            </div>
+<h1 class="text-4xl font-extrabold text-primary leading-tight -tracking-widest mb-6">Understanding Your Cycle</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed">Your cycle is more than just your period. It's a rhythmic dance of hormones that changes how you feel, think, and move every single day.</p>
+</header>
+<!-- Bento Grid: The Four Phases -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+<!-- Phase 1: Winter -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-6 overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">ac_unit</span>
+<span class="text-on-surface-variant text-sm font-medium">Days 1-7</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-primary mb-2">Inner Winter</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">This is your period. Time to rest, cozy up with a book, and be gentle with your body.</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-primary-container/20 rounded-full blur-2xl group-hover:bg-primary-container/40 transition-colors"></div>
+</div>
+<!-- Phase 2: Spring -->
+<div class="group relative bg-surface-container-low rounded-xl p-8 flex flex-col gap-6 overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="text-on-surface-variant text-sm font-medium">Days 8-13</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-tertiary mb-2">Inner Spring</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Energy is rising! You might feel more creative, social, and ready to take on new projects.</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-tertiary-container/30 rounded-full blur-2xl group-hover:bg-tertiary-container/50 transition-colors"></div>
+</div>
+<!-- Phase 3: Summer -->
+<div class="group relative bg-tertiary-container/40 rounded-xl p-8 flex flex-col gap-6 overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-on-tertiary-container text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">light_mode</span>
+<span class="text-on-surface-variant text-sm font-medium">Days 14-21</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-on-tertiary-container mb-2">Inner Summer</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Ovulation happens here. You’re likely feeling your most confident and energetic self.</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-surface-container-lowest/40 rounded-full blur-2xl group-hover:bg-surface-container-lowest/60 transition-colors"></div>
+</div>
+<!-- Phase 4: Autumn -->
+<div class="group relative bg-primary-container/30 rounded-xl p-8 flex flex-col gap-6 overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">leaf_spark</span>
+<span class="text-on-surface-variant text-sm font-medium">Days 22-28</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-primary-dim mb-2">Inner Autumn</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Winding down. You might crave more personal space and notice changes in your mood.</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-primary/20 rounded-full blur-2xl group-hover:bg-primary/30 transition-colors"></div>
+</div>
+</section>
+<!-- Signature Component: The Reflection Card -->
+<section class="mb-16">
+<div class="bg-surface-container-lowest rounded-xl p-8 relative overflow-hidden shadow-sm">
+<div class="absolute top-0 right-0 w-48 h-48 bg-gradient-to-bl from-tertiary-fixed/30 to-transparent -mr-12 -mt-12 rounded-full"></div>
+<h2 class="text-2xl font-bold text-primary mb-4 relative z-10">How are you today?</h2>
+<p class="text-on-surface-variant mb-8 relative z-10 leading-relaxed">Tracking your cycle helps you understand your own unique rhythm. There's no "perfect" cycle, only yours.</p>
+<div class="flex flex-wrap gap-3 relative z-10">
+<button class="px-6 py-3 rounded-full bg-surface-container-low hover:bg-primary-container/20 text-on-surface font-medium transition-all">Calm</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-low hover:bg-primary-container/20 text-on-surface font-medium transition-all">Energetic</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-low hover:bg-primary-container/20 text-on-surface font-medium transition-all">Quiet</button>
+<button class="px-6 py-3 rounded-full bg-primary text-on-primary font-bold shadow-md hover:scale-105 active:scale-95 transition-all">Log Feeling</button>
+</div>
+</div>
+</section>
+<!-- Illustration Section (Organic Overlap) -->
+<section class="mb-16 relative py-12">
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="w-full md:w-1/2 relative">
+<div class="w-full aspect-square bg-tertiary-container rounded-[4rem] rotate-3 absolute inset-0 -z-10"></div>
+<img alt="Mindful stretching" class="w-full aspect-square object-cover rounded-xl shadow-xl -rotate-2" data-alt="Inclusive illustration of diverse young women in soft natural lighting practicing gentle movement and self-care in a sun-drenched room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcqVQQIu36NXivAwqnQ3Vo5ubmDMJfq-E9pcNHa9MOuo_wUnU_3FXxYYyAtfbS2DW5CgAXVe-UCeO3Zi0zZRH7UDPQtF037iJ7AqUItmzqpBU42tB5h-6NU_UWycGWSrkO8nt9tyA3oMunblu9UGo5axQLTRxviKkXkjyoN4RxpX-jkiI-s0wwnLqYijLPkYDv8AE3dh7-PJX2KoerDrcuCf4niUwQzQgOnJdqbaSm64hhggWdpOHnREeSRiuBAOsY7wI95OzQ9w"/>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="text-3xl font-extrabold text-primary mb-4 leading-tight">Body Literacy is Power</h2>
+<p class="text-on-surface-variant leading-relaxed">Knowing what’s happening inside helps you feel more in control. Whether it's why you feel extra hungry or why you're more emotional, your hormones are simply sending you messages.</p>
+</div>
+</div>
+</section>
+<!-- Resource Cards -->
+<section class="mb-16">
+<div class="flex justify-between items-end mb-8">
+<h2 class="text-2xl font-bold text-primary">Library &amp; Tools</h2>
+<a class="text-sm font-bold text-tertiary hover:opacity-80 underline underline-offset-4" href="#">See all</a>
+</div>
+<div class="space-y-6">
+<!-- Video Resource -->
+<div class="flex gap-6 items-center p-4 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-24 h-24 flex-shrink-0 bg-primary-container rounded-lg overflow-hidden relative">
+<img alt="Self care" class="w-full h-full object-cover" data-alt="Atmospheric photo of a warm cup of herbal tea and a journal on a linen bedsheet with soft morning shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsN27lt7wPPUjv08-Sb-Cm-PyVDr1HN_DCApey158R0Phn68Gy5qBkME5PIoxYbXMFQkRiSI7sVpadg2Mbnf-USDx7sAtIIkB0GSciQyaniTm52VyZHyLFFPIgYLLEHOup8b1knwbfe8RIyDca_nDbezGRZz-MogBug9XWi3v6bNzt_0HnpDT-WECcD1uuZUefZr4k9x6mwediW0VUkqZSkeS0UleG6k2rnk92nb5Lwtp9GS8UlAOEinA0ZDz8HIt5Y5O-AePtqA"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/20">
+<span class="material-symbols-outlined text-white text-3xl">play_circle</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-lg text-primary mb-1 group-hover:text-primary-dim transition-colors">Period Myths: Busted!</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">A 5-minute video answering common questions about starting your period.</p>
+<div class="flex gap-3 mt-2">
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-widest bg-tertiary-container/30 px-2 py-0.5 rounded">Video</span>
+<span class="text-[10px] font-medium text-on-surface-variant uppercase tracking-widest">5 min read</span>
+</div>
+</div>
+</div>
+<!-- Article Resource -->
+<div class="flex gap-6 items-center p-4 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-24 h-24 flex-shrink-0 bg-secondary-container rounded-lg overflow-hidden">
+<img alt="Inclusive art" class="w-full h-full object-cover" data-alt="Gentle abstract watercolor painting with warm sage green and dusty terracotta tones representing flow and harmony" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXE4-ATeKAV8D8dVJ5agrPwHR8S69tnHOBETQo8BPDITbruLsw5LqXWiAWvAncowWS_1zJhApmATMAw4YOkUUM8nGeXwp2gD2tObMCnrLzMOWlmwrsxxi5PqMaNrHQ4xeMWcB8q93GBe2e2K15KXwgL6jwH6JZu3VVL3gBEGWv7Y5yhcv3Z4HgIPYBB06oo2uLlIkGu0-GcPNZqfpWeFlIu_tZxaBqfI70Z5Axh6mCOg_3czTQViEAJxaU_WesVftMfY6YfMvpZg"/>
+</div>
+<div>
+<h4 class="font-bold text-lg text-primary mb-1 group-hover:text-primary-dim transition-colors">Your First Kit</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Everything you need to feel prepared and comfortable, from bags to snacks.</p>
+<div class="flex gap-3 mt-2">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-widest bg-secondary-container/30 px-2 py-0.5 rounded">Article</span>
+<span class="text-[10px] font-medium text-on-surface-variant uppercase tracking-widest">3 min read</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-8 bg-[#fef8f3]/90 dark:bg-[#35322d]/90 backdrop-blur-xl rounded-t-[3rem] z-50 shadow-[0_-8px_32px_rgba(140,78,59,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8c4e3b] text-[#fff7f5] rounded-full px-5 py-2 transition-all duration-300 scale-100" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">forum</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase">Community</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase">Profile</span>
+</a>
+</nav>
+</body></html>

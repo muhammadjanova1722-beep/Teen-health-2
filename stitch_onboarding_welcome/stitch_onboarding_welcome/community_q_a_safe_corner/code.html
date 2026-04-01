@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Safe Corner - Community Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;0,800;1,800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#fff6ff",
+                        "on-tertiary": "#e9ffe5",
+                        "secondary-fixed-dim": "#e5cafe",
+                        "primary-dim": "#7e4330",
+                        "surface-variant": "#e8e1da",
+                        "on-surface": "#35322d",
+                        "on-primary-container": "#622d1c",
+                        "error": "#ac3434",
+                        "surface-container-low": "#f9f3ed",
+                        "on-primary": "#fff7f5",
+                        "primary": "#8c4e3b",
+                        "outline-variant": "#b7b1aa",
+                        "on-secondary-fixed": "#4b3661",
+                        "error-container": "#f56965",
+                        "surface-dim": "#e0d9d1",
+                        "on-surface-variant": "#625e59",
+                        "on-error-container": "#65000b",
+                        "tertiary-fixed-dim": "#ccebc8",
+                        "tertiary-fixed": "#daf9d6",
+                        "on-background": "#35322d",
+                        "surface": "#fef8f3",
+                        "secondary-dim": "#5f4a76",
+                        "on-primary-fixed": "#481909",
+                        "surface-tint": "#8c4e3b",
+                        "secondary-container": "#efdbff",
+                        "on-secondary-fixed-variant": "#68527f",
+                        "primary-fixed": "#fead95",
+                        "surface-container-highest": "#e8e1da",
+                        "inverse-primary": "#fead95",
+                        "inverse-on-surface": "#a09c98",
+                        "secondary": "#6c5683",
+                        "surface-container-high": "#eee7e0",
+                        "on-secondary-container": "#5e4875",
+                        "on-tertiary-fixed": "#344e35",
+                        "tertiary-container": "#daf9d6",
+                        "surface-bright": "#fef8f3",
+                        "secondary-fixed": "#efdbff",
+                        "primary-container": "#fead95",
+                        "tertiary-dim": "#3f593f",
+                        "inverse-surface": "#0f0e0b",
+                        "on-primary-fixed-variant": "#6d3624",
+                        "on-tertiary-container": "#466146",
+                        "primary-fixed-dim": "#eea088",
+                        "error-dim": "#70030f",
+                        "surface-container": "#f3ede6",
+                        "on-tertiary-fixed-variant": "#506b50",
+                        "outline": "#7f7a74",
+                        "background": "#fef8f3",
+                        "tertiary": "#4b664b",
+                        "on-error": "#fff7f6"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Lexend"],
+                        "label": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            background-color: #fef8f3;
+            color: #35322d;
+            font-family: 'Lexend', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-shadow {
+            box-shadow: 0 8px 32px rgba(140, 78, 59, 0.06);
+        }
+        .glass-nav {
+            background: rgba(254, 248, 243, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-32">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img alt="Profile" data-alt="Soft-focus profile illustration of a friendly face with warm colors and a kind expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOuUkjFBJapPuvprFNOZFHIa-m_R4WChkPkIBJn0wPn5YlJBvdu8WL1OIegjm2eujOjZm-Cbad7J9KNLl6xqYe_0OlFit107Nx_NC3WVgYnaOmD4tF7UVFsh79QLEvYUDg5cwfy36zRblpCwXkXsLHZT0KUHzspHGeRiU-ANZnlaTN8MJEZ3jL-h8Lqq3MKM5iyNxra9OGvkAoIo_foP6BqkCtBEoxrUJof1qzGxN9_okrAnNvLIi2uuyGflhU-Fg_n1bTvcvpCw"/>
+</div>
+<h1 class="text-[#8c4e3b] font-['Plus_Jakarta_Sans'] font-black italic tracking-tight text-lg">Safe Corner</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#625e59] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Hero Section / Editorial Header -->
+<section class="mb-10">
+<h2 class="font-headline text-4xl font-bold text-on-surface tracking-tight mb-4">Community Sanctuary</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-md">
+                A safe space to ask, learn, and grow together. Your identity is always private.
+            </p>
+</section>
+<!-- Search & Filter Cluster -->
+<div class="flex flex-col gap-4 mb-10">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-6 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 text-on-surface placeholder:text-on-surface-variant/60" placeholder="Search topics like 'Sleep' or 'Stress'..." type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-medium text-sm whitespace-nowrap">All Questions</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Mood</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Body</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Relationships</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Growth</button>
+</div>
+</div>
+<!-- Ask Question CTA Card -->
+<div class="mb-12 relative overflow-hidden rounded-xl bg-gradient-to-br from-primary to-primary-container p-8 text-on-primary editorial-shadow">
+<div class="relative z-10">
+<h3 class="font-headline text-2xl font-bold mb-2">Have something on your mind?</h3>
+<p class="mb-6 opacity-90 max-w-xs">Ask an anonymous question and get support from our certified experts.</p>
+<button class="bg-surface-container-lowest text-primary px-8 py-4 rounded-full font-semibold flex items-center gap-2 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined">edit_note</span>
+                    Ask anonymously
+                </button>
+</div>
+<div class="absolute -right-8 -bottom-8 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+<!-- Question Feed -->
+<div class="space-y-8">
+<!-- Feed Card 1 -->
+<article class="bg-surface-container-lowest p-6 rounded-xl editorial-shadow relative group">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-semibold">Mood</span>
+<span class="text-on-surface-variant text-xs">2 hours ago</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3 leading-snug">
+                    "Is it normal to feel really overwhelmed even when nothing 'bad' is happening?"
+                </h4>
+<div class="bg-surface-container-low p-5 rounded-lg border-l-4 border-tertiary">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-xs font-bold text-tertiary uppercase tracking-wider">Expert Response • Dr. Aris</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        Absolutely. Our brains are processing a lot at once—hormones, social changes, and school pressure. Sometimes the "overwhelm" is just our system asking for a little quiet time. Try a 5-minute breathing break.
+                    </p>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-outline-variant/10 pt-4">
+<div class="flex gap-4">
+<button class="flex items-center gap-1.5 text-on-surface-variant text-xs hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span> 42
+                        </button>
+<button class="flex items-center gap-1.5 text-on-surface-variant text-xs hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span> 12
+                        </button>
+</div>
+<button class="text-primary text-xs font-bold uppercase tracking-widest">Share</button>
+</div>
+</article>
+<!-- Reflection Card (Signature Component) -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary-fixed/40 blur-3xl"></div>
+<div class="relative z-10 text-center">
+<span class="material-symbols-outlined text-tertiary-dim mb-2">auto_awesome</span>
+<h5 class="font-headline text-lg font-bold text-on-surface mb-2">Reflection of the Day</h5>
+<p class="text-on-tertiary-container italic font-medium leading-relaxed">
+                        "Your pace doesn't determine your worth. It's okay to bloom in your own season."
+                    </p>
+</div>
+</div>
+<!-- Feed Card 2 -->
+<article class="bg-surface-container-lowest p-6 rounded-xl editorial-shadow relative group">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-semibold">Body</span>
+<span class="text-on-surface-variant text-xs">5 hours ago</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3 leading-snug">
+                    "What are some good ways to deal with skin breakouts without feeling self-conscious?"
+                </h4>
+<div class="bg-surface-container-low p-5 rounded-lg border-l-4 border-primary">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Expert Response • Nurse Maya</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        First, remember everyone experiences this! Focusing on what your skin *does* for you (protecting you) can help shift the mindset. Keep your routine simple and gentle. Consistency is better than harsh products.
+                    </p>
+</div>
+<div class="mt-4 flex items-center justify-between pt-4">
+<div class="flex gap-4">
+<button class="flex items-center gap-1.5 text-on-surface-variant text-xs hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span> 128
+                        </button>
+<button class="flex items-center gap-1.5 text-on-surface-variant text-xs hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span> 8
+                        </button>
+</div>
+<button class="text-primary text-xs font-bold uppercase tracking-widest">Share</button>
+</div>
+</article>
+<!-- Asymmetric Layout Tip -->
+<div class="grid grid-cols-2 gap-6 items-start">
+<div class="bg-[#efdbff]/50 p-6 rounded-xl transform -rotate-2">
+<h6 class="font-headline font-bold text-on-secondary-fixed mb-2">Pro-Tip</h6>
+<p class="text-xs text-on-secondary-fixed-variant leading-relaxed">
+                        Tap on a expert's name to see their full profile and other helpful articles they've written.
+                    </p>
+</div>
+<div class="pt-8">
+<div class="w-full aspect-square rounded-xl bg-surface-container overflow-hidden">
+<img alt="Self care" class="w-full h-full object-cover grayscale opacity-40 mix-blend-multiply" data-alt="Soft ethereal light filtering through leaves onto a peaceful person practicing mindful meditation in a garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR8WuWPbZVz5kQt7mPV50AQ4o7-cblVBQOX5ecFR7QtSkcXXRlYMN2jDYg-B9PHKWpBoUXMkgbQ8vTDS5kg6D6iIWZdABoF_Mkmy4OG-XhO5GnxQibJbPjlYumjpdsfQwR91G-L9Yp-Bal2rlC1iXBWIJ0W-ssWzgaD3PGSlW7xnEGjFm0dwHBNh92QwKgbVW7CCqfL5CZst3cTS7Yq2GSQLFvv2mCJEfZraFT04FOTuD-SJXjOmDerOLS58_h7l5wrRY5FKAhVg"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full glass-nav pt-3 pb-8 px-4 flex justify-around items-center rounded-t-lg editorial-shadow">
+<a class="flex flex-col items-center justify-center text-[#625e59] px-5 py-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#625e59] px-5 py-2" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8c4e3b] text-[#fff7f5] rounded-full px-5 py-2 transition-all duration-300 scale-95" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Community</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#625e59] px-5 py-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

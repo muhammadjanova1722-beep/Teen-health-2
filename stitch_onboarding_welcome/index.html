@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Safe Corner — Your Digital Sanctuary</title>
+  <meta name="description" content="Safe Corner helps teen girls track their cycle, nutrition, and body changes in a safe, empowering space."/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header id="top-bar" class="top-bar">
+    <div style="display:flex;align-items:center;gap:10px">
+      <span class="logo">Safe Corner</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <button><span class="material-symbols-outlined">notifications</span></button>
+      <div class="avatar" style="display:none">
+        <div style="width:100%;height:100%;background:var(--primary-container);display:flex;align-items:center;justify-content:center;font-size:16px">🌸</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SCREENS ===== -->
+  <div id="screen-onboarding" class="screen"></div>
+  <div id="screen-home" class="screen"></div>
+  <div id="screen-cycle" class="screen"></div>
+  <div id="screen-nutrition" class="screen"></div>
+  <div id="screen-bodylog" class="screen"></div>
+  <div id="screen-explore" class="screen"></div>
+  <div id="screen-community" class="screen"></div>
+  <div id="screen-profile" class="screen"></div>
+
+  <!-- ===== ASK MODAL ===== -->
+  <div id="ask-modal" class="modal-overlay" onclick="if(event.target===this)closeAskModal()">
+    <div class="modal-sheet">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+        <h3 style="font-weight:700;font-size:1.1rem">Ask Anonymously</h3>
+        <button onclick="closeAskModal()" style="border:none;background:none;cursor:pointer;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
+        <button class="chip active" onclick="this.classList.toggle('active')">Mood</button>
+        <button class="chip" onclick="this.classList.toggle('active')">Body</button>
+        <button class="chip" onclick="this.classList.toggle('active')">Nutrition</button>
+        <button class="chip" onclick="this.classList.toggle('active')">Relationships</button>
+      </div>
+      <textarea placeholder="Type your question here… Your identity will never be shared."></textarea>
+      <div style="display:flex;align-items:center;gap:8px;margin:12px 0 16px">
+        <span class="material-symbols-outlined" style="font-size:16px;color:var(--tertiary)">lock</span>
+        <span style="font-size:12px;color:var(--on-surface-variant)">100% anonymous. No one will know who asked.</span>
+      </div>
+      <button class="btn-primary" style="width:100%" onclick="closeAskModal()">
+        <span class="material-symbols-outlined">send</span> Submit Question
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== BOTTOM NAV ===== -->
+  <nav id="bottom-nav" class="bottom-nav" style="display:none">
+    <button class="nav-btn" data-screen="home" onclick="navigate('home')">
+      <span class="material-symbols-outlined">home</span>Home
+    </button>
+    <button class="nav-btn" data-screen="explore" onclick="navigate('explore')">
+      <span class="material-symbols-outlined">search</span>Explore
+    </button>
+    <button class="nav-btn" data-screen="community" onclick="navigate('community')">
+      <span class="material-symbols-outlined">forum</span>Community
+    </button>
+    <button class="nav-btn" data-screen="profile" onclick="navigate('profile')">
+      <span class="material-symbols-outlined">person</span>Profile
+    </button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

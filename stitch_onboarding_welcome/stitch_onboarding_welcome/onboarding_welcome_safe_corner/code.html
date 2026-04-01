@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Welcome to Kindred Bloom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#fff6ff",
+              "on-tertiary": "#e9ffe5",
+              "secondary-fixed-dim": "#e5cafe",
+              "primary-dim": "#7e4330",
+              "surface-variant": "#e8e1da",
+              "on-surface": "#35322d",
+              "on-primary-container": "#622d1c",
+              "error": "#ac3434",
+              "surface-container-low": "#f9f3ed",
+              "on-primary": "#fff7f5",
+              "primary": "#8c4e3b",
+              "outline-variant": "#b7b1aa",
+              "on-secondary-fixed": "#4b3661",
+              "error-container": "#f56965",
+              "surface-dim": "#e0d9d1",
+              "on-surface-variant": "#625e59",
+              "on-error-container": "#65000b",
+              "tertiary-fixed-dim": "#ccebc8",
+              "tertiary-fixed": "#daf9d6",
+              "on-background": "#35322d",
+              "surface": "#fef8f3",
+              "secondary-dim": "#5f4a76",
+              "on-primary-fixed": "#481909",
+              "surface-tint": "#8c4e3b",
+              "secondary-container": "#efdbff",
+              "on-secondary-fixed-variant": "#68527f",
+              "primary-fixed": "#fead95",
+              "surface-container-highest": "#e8e1da",
+              "inverse-primary": "#fead95",
+              "inverse-on-surface": "#a09c98",
+              "secondary": "#6c5683",
+              "surface-container-high": "#eee7e0",
+              "on-secondary-container": "#5e4875",
+              "on-tertiary-fixed": "#344e35",
+              "tertiary-container": "#daf9d6",
+              "surface-bright": "#fef8f3",
+              "secondary-fixed": "#efdbff",
+              "primary-container": "#fead95",
+              "tertiary-dim": "#3f593f",
+              "inverse-surface": "#0f0e0b",
+              "on-primary-fixed-variant": "#6d3624",
+              "on-tertiary-container": "#466146",
+              "primary-fixed-dim": "#eea088",
+              "error-dim": "#70030f",
+              "surface-container": "#f3ede6",
+              "on-tertiary-fixed-variant": "#506b50",
+              "outline": "#7f7a74",
+              "background": "#fef8f3",
+              "tertiary": "#4b664b",
+              "on-error": "#fff7f6"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Lexend"],
+              "label": ["Lexend"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-blob {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+        .organic-blob-alt {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar (Suppressed FAB and BottomNav per Task focused journey) -->
+<header class="fixed top-0 w-full z-50 bg-[#fef8f3]/80 backdrop-blur-xl flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="text-primary font-black italic font-headline text-xl tracking-tight">Safe Corner</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">help_outline</span>
+</div>
+</header>
+<main class="min-h-screen pt-24 pb-12 px-6 flex flex-col max-w-xl mx-auto">
+<!-- Hero Illustration Section -->
+<div class="relative w-full aspect-square mb-12 flex items-center justify-center">
+<div class="absolute inset-0 bg-tertiary-container/30 organic-blob scale-110 blur-2xl"></div>
+<div class="relative w-full h-full overflow-hidden organic-blob bg-surface-container-low shadow-sm">
+<img alt="A diverse group of young women laughing and talking together in a soft, sunlit outdoor setting." class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="A diverse group of young women laughing and talking together in a soft, sunlit outdoor setting. The style is warm, empowering, and high-quality photography, with a focus on genuine connection and a safe, supportive atmosphere. Soft-focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNYhXJWj9U1y31xwMqA-7YcDsdCy2YZ_so3EF9qT4GfiI58_pOq4n7gu7E_-iIlbzSsLPhQnWN4tSOT_I1JBh2Cl8ZXtxDHKVw4RMxzETsz71uGsptU7s4r1fBjk2hUxB3CVe0XpOyzWDr6zbr1wSwIslk3FfhRERVnjX0V4DtS2pNF9MF6godCKpsVtYY7HTak-w9reWG7DleB29MwE090HEvmcBQ3W9f_QhAs22K6l5YX6su4S4izcaecjn50dNfzwVtLU1nzA"/>
+</div>
+<!-- Decorative Badge -->
+<div class="absolute -bottom-4 -right-2 bg-secondary-container text-on-secondary-container p-4 rounded-xl shadow-lg rotate-6">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+</div>
+<!-- Welcome Message -->
+<section class="text-center mb-12">
+<h1 class="font-headline font-bold text-4xl text-primary tracking-tight mb-4 leading-tight">Welcome to your <br/>safe corner.</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed font-light">
+                A safe, non-judgmental space designed to help you grow, bloom, and understand yourself better.
+            </p>
+</section>
+<!-- Selection Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_8px_32px_rgba(140,78,59,0.04)] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary-fixed/20 blur-3xl rounded-full -mr-16 -mt-16"></div>
+<h2 class="font-headline font-bold text-xl text-on-surface mb-6 text-center">First, tell us your age group</h2>
+<div class="grid grid-cols-1 gap-4">
+<!-- Option 1 -->
+<button class="group flex items-center justify-between p-6 bg-surface-container-low hover:bg-surface-container-high transition-all duration-300 rounded-lg text-left active:scale-[0.98]">
+<div class="flex flex-col">
+<span class="font-headline font-extrabold text-2xl text-primary tracking-tighter">12–18</span>
+<span class="text-on-surface-variant font-medium">Middle school journey</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary-dim group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</button>
+<!-- Option 2 -->
+<button class="group flex items-center justify-between p-6 bg-surface-container-low hover:bg-surface-container-high transition-all duration-300 rounded-lg text-left active:scale-[0.98]">
+<div class="flex flex-col">
+<span class="font-headline font-extrabold text-2xl text-primary tracking-tighter">19–25</span>
+<span class="text-on-surface-variant font-medium">High school years</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary-dim group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</button>
+</div>
+<p class="mt-8 text-center text-sm text-on-surface-variant font-medium">
+                We use this to make sure your experience is <br/>age-appropriate and helpful.
+            </p>
+</div>
+<!-- Trust / Accessibility Note -->
+<div class="mt-12 flex flex-col items-center gap-6">
+<div class="flex items-center gap-3 px-4 py-2 bg-tertiary-container/40 rounded-full">
+<span class="material-symbols-outlined text-on-tertiary-container text-sm">lock</span>
+<span class="text-on-tertiary-container text-sm font-medium">Your data is private &amp; secure</span>
+</div>
+<div class="flex gap-8">
+<button class="text-on-surface-variant text-sm font-medium underline underline-offset-4 decoration-outline-variant/30">Privacy Policy</button>
+<button class="text-on-surface-variant text-sm font-medium underline underline-offset-4 decoration-outline-variant/30">Terms of Service</button>
+</div>
+</div>
+</main>
+<!-- Background Decorative Elements -->
+<div class="fixed top-20 -left-20 w-64 h-64 bg-primary-container/10 blur-3xl organic-blob -z-10"></div>
+<div class="fixed bottom-0 -right-20 w-80 h-80 bg-secondary-container/10 blur-3xl organic-blob-alt -z-10"></div>
+</body></html>

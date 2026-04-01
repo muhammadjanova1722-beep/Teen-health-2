@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Safe Corner - Digital Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;0,800;1,800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#fff6ff",
+                        "on-tertiary": "#e9ffe5",
+                        "secondary-fixed-dim": "#e5cafe",
+                        "primary-dim": "#7e4330",
+                        "surface-variant": "#e8e1da",
+                        "on-surface": "#35322d",
+                        "on-primary-container": "#622d1c",
+                        "error": "#ac3434",
+                        "surface-container-low": "#f9f3ed",
+                        "on-primary": "#fff7f5",
+                        "primary": "#8c4e3b",
+                        "outline-variant": "#b7b1aa",
+                        "on-secondary-fixed": "#4b3661",
+                        "error-container": "#f56965",
+                        "surface-dim": "#e0d9d1",
+                        "on-surface-variant": "#625e59",
+                        "on-error-container": "#65000b",
+                        "tertiary-fixed-dim": "#ccebc8",
+                        "tertiary-fixed": "#daf9d6",
+                        "on-background": "#35322d",
+                        "surface": "#fef8f3",
+                        "secondary-dim": "#5f4a76",
+                        "on-primary-fixed": "#481909",
+                        "surface-tint": "#8c4e3b",
+                        "secondary-container": "#efdbff",
+                        "on-secondary-fixed-variant": "#68527f",
+                        "primary-fixed": "#fead95",
+                        "surface-container-highest": "#e8e1da",
+                        "inverse-primary": "#fead95",
+                        "inverse-on-surface": "#a09c98",
+                        "secondary": "#6c5683",
+                        "surface-container-high": "#eee7e0",
+                        "on-secondary-container": "#5e4875",
+                        "on-tertiary-fixed": "#344e35",
+                        "tertiary-container": "#daf9d6",
+                        "surface-bright": "#fef8f3",
+                        "secondary-fixed": "#efdbff",
+                        "primary-container": "#fead95",
+                        "tertiary-dim": "#3f593f",
+                        "inverse-surface": "#0f0e0b",
+                        "on-primary-fixed-variant": "#6d3624",
+                        "on-tertiary-container": "#466146",
+                        "primary-fixed-dim": "#eea088",
+                        "error-dim": "#70030f",
+                        "surface-container": "#f3ede6",
+                        "on-tertiary-fixed-variant": "#506b50",
+                        "outline": "#7f7a74",
+                        "background": "#fef8f3",
+                        "tertiary": "#4b664b",
+                        "on-error": "#fff7f6"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Lexend"],
+                        "label": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fef8f3;
+            color: #35322d;
+            font-family: 'Lexend', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-shadow {
+            box-shadow: 0 8px 32px rgba(140, 78, 59, 0.04);
+        }
+        .organic-blob {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fef8f3]/80 dark:bg-[#35322d]/80 backdrop-blur-xl flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHeJQ3xaickuoQMgMBjEIP2GWYKvuaKgZysCPh48M4Uu5Qp6LNhFLSBY4TwVUbpIplDm_pc72eZIQKqk4F3D19-iYl9uVn7CNsJbhJphZ7HQ3Di_Q2BY4Xq1hbmpG-hryjDiRe5tHwLRUf8AXmMhgw3PARzS5fdEZ1uh5vkt_A2q79d6mInLzMUSlDZRp_3pkTSRbVKREgNpt2OR7C8NM57zfGPRZpp72L9NqWAwOSKTg-N583YS-jfoRMEWdVFbQS57B8jY68kQ"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-lg text-[#8c4e3b] dark:text-[#fead95]">Safe Corner</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-[#8c4e3b] dark:text-[#fead95] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Welcome Section -->
+<section class="space-y-2">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight text-on-surface">
+                Hi, sunshine. <span class="text-primary italic">Keep blooming.</span>
+</h2>
+<p class="text-on-surface-variant font-body">How are you feeling in this moment?</p>
+</section>
+<!-- Mood Check-in Widget (Signature Reflection Card) -->
+<section class="relative bg-surface-container-lowest rounded-xl p-8 editorial-shadow overflow-hidden">
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-tertiary-fixed opacity-40 blur-3xl rounded-full"></div>
+<div class="relative z-10 flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<span class="font-headline font-bold text-lg text-on-surface">Daily Check-in</span>
+<div class="flex items-center gap-2 bg-surface-container px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label text-xs font-semibold text-primary uppercase tracking-wider">5 Day Streak</span>
+</div>
+</div>
+<div class="flex justify-between items-center px-2">
+<button class="flex flex-col items-center gap-2 transition-transform active:scale-90">
+<div class="w-14 h-14 bg-surface-container-low flex items-center justify-center rounded-xl text-3xl">🌿</div>
+<span class="font-label text-[11px] font-medium text-on-surface-variant uppercase">Calm</span>
+</button>
+<button class="flex flex-col items-center gap-2 transition-transform active:scale-90">
+<div class="w-14 h-14 bg-primary-container/20 flex items-center justify-center rounded-xl text-3xl">✨</div>
+<span class="font-label text-[11px] font-medium text-primary font-bold uppercase">Happy</span>
+</button>
+<button class="flex flex-col items-center gap-2 transition-transform active:scale-90">
+<div class="w-14 h-14 bg-surface-container-low flex items-center justify-center rounded-xl text-3xl">☁️</div>
+<span class="font-label text-[11px] font-medium text-on-surface-variant uppercase">Tired</span>
+</button>
+<button class="flex flex-col items-center gap-2 transition-transform active:scale-90">
+<div class="w-14 h-14 bg-surface-container-low flex items-center justify-center rounded-xl text-3xl">🌱</div>
+<span class="font-label text-[11px] font-medium text-on-surface-variant uppercase">Growing</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Daily Tip Card (Editorial Asymmetry) -->
+<section class="grid grid-cols-12 gap-4 items-end">
+<div class="col-span-7 bg-primary text-on-primary p-6 rounded-xl space-y-4 editorial-shadow relative overflow-hidden">
+<div class="absolute -bottom-4 -left-4 w-20 h-20 bg-primary-dim/20 organic-blob"></div>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold opacity-80">Daily Affirmation</span>
+<p class="font-headline text-xl leading-snug font-bold">"My worth isn't measured by my productivity today."</p>
+<button class="text-xs font-semibold underline decoration-2 underline-offset-4 flex items-center gap-1">
+                    Read the story <span class="material-symbols-outlined text-xs" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="col-span-5 aspect-square rounded-xl overflow-hidden bg-surface-container-high">
+<img alt="Mindfulness" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUefDhx5vZ1WDGusdXq3H1aSsBM9W7bfO1_4c3VW9JhRve-m9LmmIh7CdqDOvwH1XjVJd3zNjuEJZiGsbz87OQogG1pqfsAdSKKkMo8ADAk2YBdV84jRqOQioBDDn9H_Muau0di8DiJBBd3CMxTtC1JHF07YRHQ8Rp-KTy31Pf4zqW0RyrEBJx2dVDvfSi8SEVe244Qy-ZIqRGksEacotqBYFlfYkYQ6qwsdnCjXEmg0tbhH0AHp_VHgKgMDw-icxIElIVafUOVw"/>
+</div>
+</section>
+<!-- Category Chips -->
+<section class="space-y-4">
+<div class="flex justify-between items-end px-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Explore Topics</h3>
+<span class="font-label text-xs text-primary font-medium">See all</span>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+<button class="flex-none bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full font-label text-sm font-semibold whitespace-nowrap">
+                    Hormones
+                </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-label text-sm font-medium whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                    Mental Health
+                </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-label text-sm font-medium whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                    Nutrition
+                </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-label text-sm font-medium whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                    Body Changes
+                </button>
+</div>
+</section>
+<!-- Bento Grid: Quick Access -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col justify-between h-48 editorial-shadow hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" data-icon="self_improvement">self_improvement</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface">Mind</h4>
+<p class="text-xs text-on-surface-variant mt-1">Meditations &amp; focus guides</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col justify-between h-48 editorial-shadow hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary-container/40 flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface">Body</h4>
+<p class="text-xs text-on-surface-variant mt-1">Movement for every body</p>
+</div>
+</div>
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-xl flex items-center gap-6 editorial-shadow border-2 border-outline-variant/10">
+<div class="w-20 h-20 flex-none rounded-xl overflow-hidden">
+<img alt="Nutrition" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1qTxNfds8bP4ERIY_jedgz_qCYMOZK2UDiuUsSB9_GAJEYNBbUGGkFFWnFN40qSMzWSlHeEXNOgVuydsGv3BdHIPk_VXk0u6V7vKeUOtDYkoAzOSIputjhSTTXCT_pmxZ4Zhs5Ud_WA8VwCxCsjXxoxZAQ2-_q4UG3XNqQenF29__AjQaxHk1uNgqfN0usSjv3Dk2awAKpwq5qPhDAlt9zxiybMEN4gu6F6UkwbjKQoy8QbjebRVXYtsc57VZEU3zyszIF0zwiA"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-surface">Balanced Fuel</h4>
+<p class="text-sm text-on-surface-variant mt-1">Recipes that feel good and taste better.</p>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+</section>
+<!-- Phase-Sync Training Section -->
+<section class="space-y-4">
+<div class="flex justify-between items-end px-1">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Phase-Sync Training</h3>
+<p class="text-xs text-on-surface-variant mt-1">Follicular Phase: High Energy</p>
+</div>
+<span class="font-label text-xs text-primary font-medium">Daily plan</span>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<!-- Training Card 1 -->
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow border border-outline-variant/10">
+<div class="relative h-36 bg-surface-container-high">
+<img alt="HIIT Training" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRBUYlLD0nYFvFf02KsWqyqb4TpNxqVgQ3MZ3TrrZx5R4r2cIGZw8FK5FIA-kO1_av9H32qV-0dGfHGdQBueHnBV1pe80Tum8WeGOGbfjooup9P1vqyrFqo4hHdgUuGG1-c15weNdDEUQHk7RRRz9d3UNUYN6inJPAjGtedBBcbW27nZwpSIqlNHYwbETjFiyPDlpgkhC0qxpze7KsN0o5TzKDTYrRm31cz_mbm4je4NFyC4msltfDazHeN16-kvBWfQg2L9Pmpg"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center">
+<div class="w-10 h-10 bg-white/90 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">25 min</div>
+</div>
+<div class="p-4">
+<span class="font-label text-[10px] text-tertiary font-bold uppercase tracking-widest">Strength</span>
+<h4 class="font-headline font-bold text-on-surface text-sm mt-1">Dynamic Flow HIIT</h4>
+<p class="text-xs text-on-surface-variant mt-1">Boost metabolism &amp; strength</p>
+</div>
+</div>
+<!-- Training Card 2 -->
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow border border-outline-variant/10">
+<div class="relative h-36 bg-surface-container-high">
+<img alt="Meditation" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjEMxw5IVj_Ez0WgPEaBlipM8M6qVBe7BMiEiHCmxIVxYV19dWAaBym4ENqZgOyO2sNyIRCDJn7UR_53GIYFpvLBR2Gnf9UvHswoZuK9wUhDYrlvlFGeyZmRX5zUIJgBQxsQaMKpjxC50w7vNnQYDrdHmB6VQy_Mk11tbfPw90vc6qIbH7OkImgX6PpmggnaLEqOvqtpzT8TkqI2fU0Q93uN4rMJREZPox6jwtmsFMakq7fohhMYfT9c8HVV1cjhmUoHjwbwI-_A"/>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center">
+<div class="w-10 h-10 bg-white/90 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">10 min</div>
+</div>
+<div class="p-4">
+<span class="font-label text-[10px] text-secondary font-bold uppercase tracking-widest">Meditation</span>
+<h4 class="font-headline font-bold text-on-surface text-sm mt-1">Clarity &amp; Intention</h4>
+<p class="text-xs text-on-surface-variant mt-1">Mindset for your peak phase</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Daily Articles Section -->
+<section class="space-y-4">
+<div class="flex justify-between items-end px-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Daily Articles</h3>
+<span class="font-label text-xs text-primary font-medium">Read all</span>
+</div>
+<div class="space-y-4">
+<!-- Article 1 -->
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high flex-none">
+<img alt="Article thumbnail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCCy7bKidNyeVq-6qKFFGP81lAKd6DNdPjfEa1A0JsG_ol6VAGxkGZ5eU2mZjWxz03pKzdVE7GERMfXc44T7JyK9QPx8y-H-4i_3WmeI8E9fr_HehzGXGHlfkR0__57oBZ4IYJuTQa8oFCQ2hv7RHYD6cJmWDao3Hk_TvFHHk_5MLID7-mORSxI4XaaQOa7tQGNuqFDHsSE053s5uQFNwRWEFeNBVLCt8Ve7Ke3zu6oTR3CkHautdZxLa_bwcQ-I7-fmffSL9VfQ"/>
+</div>
+<div class="flex-1 overflow-hidden">
+<span class="text-[10px] font-bold text-primary-dim uppercase tracking-wider">Hormone Health</span>
+<h4 class="font-headline font-bold text-on-surface text-sm truncate">The Science of Cycle Syncing</h4>
+<p class="text-xs text-on-surface-variant mt-0.5 line-clamp-1">How to work with your body's natural rhythms.</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Article 2 -->
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high flex-none">
+<img alt="Article thumbnail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxQ7RB-5hn6xlA7jxf6BIo-oVzq-Ar57U1YtjvQQw-woPdlW_CEePTaGpRH4tviJCCPrBsC9gi3llny6S4PUawG7aD4x6oYK3G4NylQVsswgdh9ppd1KHFjuhz84UgqRGZP4ft82ZVFmIkFEJjV12RFQZDdf734uJmf-cP-XQm2kcPAL6RnuM2BqoCYI-zwGBLYp3OlgKvfdNC7Kfe9q1aYFJSksKZoqoDhIs1EwaFTsBO-6qYqcqmg1bdNZU0f3KncvCjKeocIg"/>
+</div>
+<div class="flex-1 overflow-hidden">
+<span class="text-[10px] font-bold text-tertiary-dim uppercase tracking-wider">Nutrition</span>
+<h4 class="font-headline font-bold text-on-surface text-sm truncate">3 Superfoods for Your Skin</h4>
+<p class="text-xs text-on-surface-variant mt-0.5 line-clamp-1">Glow from the inside out with these additions.</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-8 bg-[#fef8f3]/90 dark:bg-[#35322d]/90 backdrop-blur-xl rounded-t-[3rem] z-50 shadow-[0_-8px_32px_rgba(140,78,59,0.06)]">
+<button class="flex flex-col items-center justify-center bg-[#8c4e3b] text-[#fff7f5] rounded-full px-5 py-2 transition-all duration-300 scale-90">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Explore</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-colors">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Community</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#625e59] dark:text-[#b7b1aa] px-5 py-2 hover:text-[#8c4e3b] transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Lexend'] text-[11px] font-medium tracking-wide uppercase mt-1">Profile</span>
+</button>
+</nav>
+</body></html>
